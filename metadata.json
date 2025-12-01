@@ -1,0 +1,8 @@
+{
+  "name": "Gyan Setu",
+  "description": "A platform connecting senior citizens (Gurus) with younger generations (Shishyas). Gurus share their life experiences and knowledge through blogs, images, and videos, earning a side income, while Shishyas gain valuable insights and advice.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
